@@ -4,6 +4,17 @@ A C++ command-line student record system. It stores data in PostgreSQL and runs 
 
 Author: Jeyhun Shirin, student no. 230304112.
 
-Pages: Weekly progress (Week 1, Week 2, Week 3), Architecture, Design decisions, Testing, Troubleshooting, Demo script.
+## Pages
+- [Week 1 Progress](Week-1-Progress)
+- [Week 2 Progress](Week-2-Progress)
+- [Week 3 Progress](Week-3-Progress)
+- [Architecture](Architecture)
+- [Design Decisions](Design-Decisions)
+- [Testing](Testing)
+- [Troubleshooting](Troubleshooting)
+- [Demo Script](Demo-Script)
+- [Git Workflow](Git-Workflow)
+- [Release Notes v1.0](Release-Notes-v1.0)
 
-Quick start: copy .env.example to .env, set DB_PASSWORD, then run ./scripts/start.sh. See INSTALL.md and MANUAL.md in the repository.
+## Quick start
+Copy `.env.example` to `.env`, set `DB_PASSWORD`, then run `./scripts/start.sh`. See INSTALL.md and MANUAL.md in the repository.
